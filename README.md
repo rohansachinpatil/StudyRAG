@@ -1,4 +1,4 @@
-# StudyRAG ⚡ — AI Study Assistant
+# StudyRAG ⚡ — RAG-Powered AI Study Assistant
 
 StudyRAG is a professional, AI-powered study assistant inspired by Google's NotebookLM. It allows students to upload their learning materials (PDFs, textbooks, lecture notes) and interact with them using a Retrieval-Augmented Generation (RAG) pipeline.
 
